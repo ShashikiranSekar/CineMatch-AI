@@ -1,0 +1,35 @@
+{
+  "k": 10,
+  "relevance_threshold": 4.0,
+  "train_size": 80000,
+  "test_size": 20000,
+  "evaluated_users": 456,
+  "weights": {
+    "content_weight": 0.4,
+    "collaborative_weight": 0.6
+  },
+  "metrics": [
+    {
+      "Model": "Content-Based Filtering",
+      "RMSE": 1.0493,
+      "MAE": 0.8362,
+      "Precision@10": 0.0496,
+      "Recall@10": 0.0226
+    },
+    {
+      "Model": "Collaborative Filtering",
+      "RMSE": 1.0105,
+      "MAE": 0.7981,
+      "Precision@10": 0.123,
+      "Recall@10": 0.0474
+    },
+    {
+      "Model": "Hybrid Recommendation",
+      "RMSE": 1.0079,
+      "MAE": 0.8027,
+      "Precision@10": 0.0967,
+      "Recall@10": 0.0417
+    }
+  ],
+  "split_methodology": "MovieLens official u1.base / u1.test (80/20)"
+}
